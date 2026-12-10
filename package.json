@@ -1,0 +1,45 @@
+{
+  "name": "sketchbook-cast",
+  "productName": "Sketchbook Cast",
+  "version": "1.0.0",
+  "description": "Show what you draw in Sketchbook Studio on iPad or Android tablet live on a Mac or PC screen.",
+  "author": "Tertiary Infotech Academy Pte Ltd",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "serve": "python3 -m http.server 8765 --directory web",
+    "dist:mac": "electron-builder --mac",
+    "dist:win": "electron-builder --win",
+    "dist": "electron-builder --mac --win"
+  },
+  "build": {
+    "appId": "com.tertiaryinfotech.sketchbookcast",
+    "productName": "Sketchbook Cast",
+    "copyright": "Copyright © 2026 Tertiary Infotech Academy Pte Ltd",
+    "files": ["electron/**", "web/**", "package.json"],
+    "directories": { "buildResources": "build", "output": "dist" },
+    "mac": {
+      "target": [{ "target": "dmg", "arch": ["universal"] }],
+      "category": "public.app-category.education",
+      "icon": "build/icon.png"
+    },
+    "dmg": { "artifactName": "Sketchbook-Cast-mac.dmg" },
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64", "arm64"] }],
+      "icon": "build/icon.png",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Sketchbook-Cast-Setup.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^37.0.0",
+    "electron-builder": "^26.0.0"
+  }
+}

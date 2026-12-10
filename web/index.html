@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sketchbook Cast</title>
+  <meta name="description" content="Show what you draw in Sketchbook Studio on iPad or Android tablet live on a Mac or PC screen. Scan the QR code from the app to connect.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="board" aria-label="Live drawing from the tablet"></canvas>
+
+  <header id="bar" class="bar">
+    <div class="brand"><img src="icon-192.png" alt=""><span>Sketchbook Cast</span></div>
+    <div id="status" class="status"><span class="dot"></span><span id="statusText">Starting…</span></div>
+    <div id="pageInfo" class="page-info" hidden></div>
+    <div class="actions">
+      <button id="qrButton" type="button" title="Show the QR code">Connect a tablet</button>
+      <button id="fullButton" type="button" title="Full screen (F)">Full screen</button>
+      <button id="newButton" type="button" title="Start a new session with a new code">New session</button>
+    </div>
+  </header>
+
+  <section id="pair" class="pair" hidden>
+    <div class="pair-card">
+      <h1>Show your drawing on this screen</h1>
+      <div class="pair-body">
+        <div id="qr" class="qr" aria-label="QR code to connect"></div>
+        <div class="pair-steps">
+          <ol>
+            <li>Open <strong>Sketchbook Studio</strong> on your iPad or iPhone (Android coming soon).</li>
+            <li>Open a sketch and tap <strong>Cast</strong> in the top bar (iPad), or the <strong>Actions</strong> menu, then <strong>Cast to Screen</strong>.</li>
+            <li>Scan this code, or type it in:</li>
+          </ol>
+          <div id="code" class="code" aria-label="Session code"></div>
+          <p class="hint">Everything you draw appears here live. Sessions end after 48 hours, or when you start a new session.</p>
+          <button id="closePair" type="button" class="secondary" hidden>Hide</button>
+        </div>
+      </div>
+      <p class="credit">Powered by <a href="https://www.tertiaryinfotech.com" target="_blank" rel="noopener">Tertiary Infotech Academy Pte Ltd</a></p>
+    </div>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="vendor/qrcode.min.js"></script>
+  <script type="module" src="cast.js"></script>
+</body>
+</html>
