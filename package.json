@@ -1,8 +1,8 @@
 {
   "name": "sketchbook-cast",
   "productName": "Sketchbook Cast",
-  "version": "1.0.0",
-  "description": "Show what you draw in Sketchbook Studio on iPad or Android tablet live on a Mac or PC screen.",
+  "version": "1.14.0",
+  "description": "Show what you draw in LahLah Sketch on iPad or Android tablet live on a Mac or PC screen.",
   "author": "Tertiary Infotech Academy Pte Ltd",
   "license": "UNLICENSED",
   "private": true,
@@ -28,8 +28,7 @@
     "dmg": { "artifactName": "Sketchbook-Cast-mac.dmg" },
     "win": {
       "target": [{ "target": "nsis", "arch": ["x64", "arm64"] }],
-      "icon": "build/icon.png",
-      "signAndEditExecutable": false
+      "icon": "build/icon.png"
     },
     "nsis": {
       "oneClick": false,

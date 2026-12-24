@@ -1,6 +1,6 @@
 # Sketchbook Cast
 
-Show what you draw in **Sketchbook Studio** on an iPad or iPhone live on a Mac or PC screen. A trainer draws on the tablet and the class watches on the projector.
+Show what you draw in **LahLah Sketch** on an iPad or iPhone live on a Mac or PC screen. A trainer draws on the tablet and the class watches on the projector.
 
 ![Sketchbook Cast: the pairing screen with its QR code and 6-character code](screenshot.png)
 
@@ -20,13 +20,13 @@ Older versions are on the [Releases](https://github.com/alfredang/sketchbook-cas
 ## How to use it
 
 1. On the Mac or PC, open the web viewer or the Sketchbook Cast app. It shows a QR code and a 6-character code.
-2. In Sketchbook Studio (1.10 or later), open a drawing and tap the **Cast** button in the top bar (iPad), or choose **Actions (•••) > Cast to Screen**.
+2. In LahLah Sketch (1.10 or later), open a drawing and tap the **Cast** button in the top bar (iPad), or choose **Actions (•••) > Cast to Screen**.
 3. Scan the QR code, or type the code.
 4. Draw. Each stroke appears on the screen as you draw it, and then the screen shows the exact page with all its layers, brushes and photos. When you change pages, the screen follows.
 
 To stop, tap the **Casting** badge on the tablet and choose **Stop Casting**. On the screen, **New session** shows a new code, **Full screen** (or the F key) fills the screen, and **Connect a tablet** shows the QR code again.
 
-The Android version of Sketchbook Studio will get Cast to Screen in a later release.
+The Android version of LahLah Sketch will get Cast to Screen in a later release.
 
 ## How it works
 
@@ -60,10 +60,10 @@ npm install
 npm run serve        # viewer at http://localhost:8765
 npm start            # desktop app
 npm run dist:mac     # dist/Sketchbook-Cast-mac.dmg
-npm run dist:win     # dist/Sketchbook-Cast-Setup.exe
+npm run dist:win     # dist/Sketchbook-Cast-Setup.exe (run on Windows: it sets the icon inside the .exe)
 ```
 
-To publish a release, push a tag such as `v1.0.1`: the `desktop.yml` workflow builds both installers and attaches them to the release under the same file names, so the download links above always get the newest version.
+To publish a release, push a tag such as `v1.14.1`: the `desktop.yml` workflow builds both installers and attaches them to the release under the same file names, so the download links above always get the newest version.
 
 ---
 
