@@ -22,7 +22,7 @@ function createWindow() {
     autoHideMenuBar: true,
     webPreferences: { contextIsolation: true, sandbox: true },
   });
-  win.loadURL('app://cast/index.html');
+  win.loadURL(`app://cast/index.html?version=${app.getVersion()}`);
   // Links leave the app for the default browser.
   win.webContents.setWindowOpenHandler(({ url }) => {
     shell.openExternal(url);

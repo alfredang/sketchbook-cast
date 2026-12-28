@@ -349,6 +349,10 @@ async function start() {
   }
 }
 
+// The desktop app passes its version. The web viewer has none to show.
+const appVersion = new URLSearchParams(location.search).get('version');
+if (appVersion) $('appVersion').textContent = ` · Version ${appVersion}`;
+
 $('qrButton').addEventListener('click', () => room && showPairing(room.code));
 $('closePair').addEventListener('click', hidePairing);
 $('fullButton').addEventListener('click', toggleFullscreen);
